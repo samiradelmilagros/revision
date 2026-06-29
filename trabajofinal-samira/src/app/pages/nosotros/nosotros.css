@@ -1,0 +1,60 @@
+.nosotros-fondo {
+  min-height: 100vh;
+  background-image: url(/fondonosotros.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 60px 0;
+}
+
+
+.titulo-nosotros {
+  background: rgba(255,255,255,0.85);
+  width: 80%;
+  margin: auto;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.titulo-nosotros h1 {
+  color: #C9A227;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+
+.caja-nosotros {
+  margin-top: 50px;
+  background: rgba(255,255,255,0.9);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+
+.caja-nosotros h2 {
+  color: #C9A227;
+  font-weight: bold;
+}
+
+
+.caja-nosotros p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.caja-nosotros2{
+    margin-top: 50px;
+  background: rgba(255,255,255,0.9);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+.caja-nosotros2 p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.caja-nosotros2 h2 {
+  color: #C9A227;
+  font-weight: bold;
+}

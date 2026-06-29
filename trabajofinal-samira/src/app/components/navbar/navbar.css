@@ -1,0 +1,42 @@
+.fondonav{
+    background-color: black;
+  width: 228%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fondo1{
+   width: 90%;
+  height: 300px;
+  object-fit: cover;
+
+}
+.fondo3{
+     width: 40%;
+  height: 300px;
+  object-fit: cover;
+
+}
+.fondonav2{
+      background-color: #c9a227;
+      width: 228%;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-link {
+  border: 1px solid #fcfcfc;
+  color: rgb(244, 244, 248);
+  border-radius: 25px;
+
+}
+
+.nav-link:hover {
+  border: 1px solid #f7f6f3;
+  color: #000000;
+  transform: scale(1.05);
+
+}

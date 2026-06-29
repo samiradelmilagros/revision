@@ -1,0 +1,33 @@
+
+.container{
+  
+    background-color: rgb(255, 255, 255);
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+
+
+h2{
+    
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+}
+
+.card{
+    background-color: #c9a227;
+}
+
+.form-control{
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.btn{
+    border-radius: 30px;
+    padding: 10px 40px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+}

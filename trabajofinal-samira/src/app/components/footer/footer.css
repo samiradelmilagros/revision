@@ -1,0 +1,18 @@
+.footer {
+  background:#C9A227;
+  color: rgb(255, 255, 255);
+  margin-top: 50px;
+}
+
+.footer h5 {
+  color: #ffffff;
+}
+
+.footer hr {
+  border-color: #C9A227;
+}
+.btn {
+   background: #C9A227;
+    color: rgba(255, 255, 255, 0.952);
+
+}

@@ -1,0 +1,13 @@
+<div class="card ">
+                <hr>               
+                 <div class="d-flex justify-content-center  ">
+                    <img [src]="producto.imagen" 
+                    [alt]="producto.nombre"
+                     class="card-img-top ">
+                </div> 
+                <div class="card-body text-center">
+                        <p>{{producto.nombre}}</p> 
+                        <p>{{producto.precio}}</p>
+                    <button class="btn btn-success" (click)="onAgregar()">Comprar</button>
+                </div>
+            </div>
